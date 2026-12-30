@@ -13,11 +13,11 @@
 
 延长时间每天1500分钟：
 
-<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/2ff3fda0-7be7-479a-a7ba-c92dd4f6b9ce" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/2ff3fda0-7be7-479a-a7ba-c92dd4f6b9ce" />
 
 延长兑换每天2000次：
 
-<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/19533f98-9e62-4674-aa25-a3f44e24dd83" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/19533f98-9e62-4674-aa25-a3f44e24dd83" />
 
 ## 许可证与署名
 
