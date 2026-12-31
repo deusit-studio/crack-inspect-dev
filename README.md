@@ -17,7 +17,7 @@
 
 延长兑换每天2000次：
 
-<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/19533f98-9e62-4674-aa25-a3f44e24dd83" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/0eeefc1c-64c1-4464-b2aa-f76c0eb1c446" />
 
 ## 许可证与署名
 
